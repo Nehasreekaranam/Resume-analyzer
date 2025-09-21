@@ -1,0 +1,12 @@
+{
+    "role": "data analyst",
+    "must_have": [
+        "python",
+        "sql",
+        "excel"
+    ],
+    "nice_to_have": [
+        "tableau",
+        "power bi"
+    ]
+}

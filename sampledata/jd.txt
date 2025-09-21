@@ -1,0 +1,4 @@
+Job Title: Data Scientist
+Must-have skills: Python, Machine Learning, SQL, Statistics
+Good-to-have skills: Deep Learning, NLP, Cloud
+Qualification: B.Tech / M.Tech / MSc in Computer Science
